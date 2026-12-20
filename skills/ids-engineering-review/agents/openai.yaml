@@ -1,0 +1,14 @@
+interface:
+  display_name: IDS · Проверка конструкторской документации
+  short_description: Проверка КД, плат, расчётов и данных для производства
+  default_prompt: Используй $ids-engineering-review для проверки комплекта КД, укажи
+    расхождения с ТЗ и готовность к передаче заказчику и на производство.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
